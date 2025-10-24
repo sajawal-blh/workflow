@@ -1,0 +1,14 @@
+ name: first flow
+
+ on: 
+   push:
+     branches: [main]
+
+ jobs:
+    demo:
+     runs-on: obuntu-latest
+
+     steps: 
+      - name: Greetings
+        run: echo "HEllo apun a gya h "
+     
